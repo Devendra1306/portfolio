@@ -462,7 +462,7 @@
             </section>
 
             <!-- ═══════════════════════════════════════════ -->
-            <!-- PROJECTS — COURSE DESIGN CARDS GRID          -->
+            <!-- PROJECTS — 3D COVERFLOW FEATURED CAROUSEL    -->
             <!-- ═══════════════════════════════════════════ -->
             <section id="projects">
                 <div class="carousel-header corner-squares">
@@ -476,212 +476,184 @@
                     </div>
                 </div>
 
-                <div class="project-cards-grid" data-reveal-group>
+                <!-- 3D Coverflow Stage -->
+                <div class="coverflow-stage" id="coverflow-stage">
+                    <!-- Overlay Navigation Arrows -->
+                    <button id="coverflow-prev" class="coverflow-arrow prev" aria-label="Previous Project">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <button id="coverflow-next" class="coverflow-arrow next" aria-label="Next Project">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+                    </button>
 
-                    <!-- Project 1: Best Outgoing Student Portal -->
-                    <article class="course-card green" data-reveal-item>
-                        <div class="card-header">
-                            <div class="date">React.js &bull; AWS EC2</div>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="card-icon" aria-hidden="true">
-                                <path fill-rule="evenodd" d="M10.5 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" clip-rule="evenodd" />
-                            </svg>
-                        </div>
-                        <div class="card-body">
-                            <h3>Best Outgoing Student</h3>
-                            <p>Institutional recognition &amp; academic ranking portal for Sri Vasavi Engineering College.</p>
-                            <div class="progress">
-                                <span>Completion</span>
-                                <div class="progress-bar" style="--progress: 100%;"></div>
-                                <span>100%</span>
-                            </div>
-                        </div>
-                        <div class="card-footer">
-                            <ul>
-                                <li>
-                                    <img src="/project_bos.png" alt="Best Outgoing Student Portal preview" />
-                                </li>
-                                <li>
-                                    <a href="http://117.213.202.136/bos/" target="_blank" rel="noopener noreferrer" class="btn-add" aria-label="Open Best Outgoing Student Portal">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 0 1 .75.75v6.75h6.75a.75.75 0 0 1 0 1.5h-6.75v6.75a.75.75 0 0 1-1.5 0v-6.75H4.5a.75.75 0 0 1 0-1.5h6.75V4.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
-                                        </svg>
+                    <div class="coverflow-track" id="coverflow-track">
+
+                        <!-- Slide 1 -->
+                        <article class="coverflow-card active" data-index="0">
+                            <div class="card-split">
+                                <div class="card-left">
+                                    <span class="card-eyebrow">INSTITUTIONAL RECOGNITION HUB</span>
+                                    <h3 class="card-heading">BEST OUTGOING STUDENT PORTAL</h3>
+                                    <p class="card-text">A student achievement and recognition platform designed to manage and showcase outstanding student performance, academic rankings, and extracurricular awards for Sri Vasavi Engineering College.</p>
+                                    <div class="card-pills">
+                                        <span class="pill pill-red">PORTAL</span>
+                                        <span class="pill pill-red">MANAGEMENT</span>
+                                        <span class="pill">REACT.JS</span>
+                                        <span class="pill">AWS EC2</span>
+                                    </div>
+                                    <a class="card-link" href="http://117.213.202.136/bos/" target="_blank" rel="noopener noreferrer">
+                                        Launch Site
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
                                     </a>
-                                </li>
-                            </ul>
-                            <a href="http://117.213.202.136/bos/" target="_blank" rel="noopener noreferrer" class="btn-countdown">Live Site</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 2: Nyaya Vyavastha -->
-                    <article class="course-card blue" data-reveal-item>
-                        <div class="card-header">
-                            <div class="date">Next.js &bull; AI Assistant</div>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="card-icon" aria-hidden="true">
-                                <path fill-rule="evenodd" d="M10.5 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" clip-rule="evenodd" />
-                            </svg>
-                        </div>
-                        <div class="card-body">
-                            <h3>Nyaya Vyavastha</h3>
-                            <p>AI-powered legal awareness &amp; document insights web platform.</p>
-                            <div class="progress">
-                                <span>Completion</span>
-                                <div class="progress-bar" style="--progress: 100%;"></div>
-                                <span>100%</span>
+                                </div>
+                                <div class="card-right">
+                                    <div class="preview-frame">
+                                        <span class="live-pill">LIVE</span>
+                                        <img src="/project_bos.png" alt="Best Outgoing Student Management System" class="preview-img" />
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                        <div class="card-footer">
-                            <ul>
-                                <li>
-                                    <img src="/project_nyaya.png" alt="Nyaya Vyavastha preview" />
-                                </li>
-                                <li>
-                                    <a href="https://nyayavyavasth.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-add" aria-label="Open Nyaya Vyavastha">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 0 1 .75.75v6.75h6.75a.75.75 0 0 1 0 1.5h-6.75v6.75a.75.75 0 0 1-1.5 0v-6.75H4.5a.75.75 0 0 1 0-1.5h6.75V4.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
-                                        </svg>
-                                    </a>
-                                </li>
-                            </ul>
-                            <a href="https://nyayavyavasth.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-countdown">Live Site</a>
-                        </div>
-                    </article>
+                        </article>
 
-                    <!-- Project 3: Arogya Raksha -->
-                    <article class="course-card orange" data-reveal-item>
-                        <div class="card-header">
-                            <div class="date">React.js &bull; Healthcare</div>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="card-icon" aria-hidden="true">
-                                <path fill-rule="evenodd" d="M10.5 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" clip-rule="evenodd" />
-                            </svg>
-                        </div>
-                        <div class="card-body">
-                            <h3>Arogya Raksha</h3>
-                            <p>Digital health management portal for medical guidance and health tracking.</p>
-                            <div class="progress">
-                                <span>Completion</span>
-                                <div class="progress-bar" style="--progress: 100%;"></div>
-                                <span>100%</span>
+                        <!-- Slide 2 -->
+                        <article class="coverflow-card" data-index="1">
+                            <div class="card-split">
+                                <div class="card-left">
+                                    <span class="card-eyebrow">AI LEGAL AWARENESS PLATFORM</span>
+                                    <h3 class="card-heading">NYAYA VYAVASTHA</h3>
+                                    <p class="card-text">An AI-powered legal assistant and legal awareness web platform designed to simplify legal information for users, providing quick answers, document insights, and legal resources.</p>
+                                    <div class="card-pills">
+                                        <span class="pill pill-red">AI ASSISTANT</span>
+                                        <span class="pill pill-red">LEGAL TECH</span>
+                                        <span class="pill">NEXT.JS</span>
+                                        <span class="pill">AWS EC2</span>
+                                    </div>
+                                    <a class="card-link" href="https://nyayavyavasth.vercel.app" target="_blank" rel="noopener noreferrer">
+                                        Launch Site
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                                    </a>
+                                </div>
+                                <div class="card-right">
+                                    <div class="preview-frame">
+                                        <span class="live-pill">LIVE</span>
+                                        <img src="/project_nyaya.png" alt="NyayaVyavasth" class="preview-img" />
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                        <div class="card-footer">
-                            <ul>
-                                <li>
-                                    <img src="/project_arogya.png" alt="Arogya Raksha preview" />
-                                </li>
-                                <li>
-                                    <a href="https://arogyaraksha-one.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-add" aria-label="Open Arogya Raksha">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 0 1 .75.75v6.75h6.75a.75.75 0 0 1 0 1.5h-6.75v6.75a.75.75 0 0 1-1.5 0v-6.75H4.5a.75.75 0 0 1 0-1.5h6.75V4.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
-                                        </svg>
-                                    </a>
-                                </li>
-                            </ul>
-                            <a href="https://arogyaraksha-one.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-countdown">Live Site</a>
-                        </div>
-                    </article>
+                        </article>
 
-                    <!-- Project 4: Sample Contributors -->
-                    <article class="course-card red" data-reveal-item>
-                        <div class="card-header">
-                            <div class="date">Next.js &bull; Open Source</div>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="card-icon" aria-hidden="true">
-                                <path fill-rule="evenodd" d="M10.5 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" clip-rule="evenodd" />
-                            </svg>
-                        </div>
-                        <div class="card-body">
-                            <h3>Sample Contributors</h3>
-                            <p>Contributor management &amp; gamified open-source collaboration engine.</p>
-                            <div class="progress">
-                                <span>Completion</span>
-                                <div class="progress-bar" style="--progress: 100%;"></div>
-                                <span>100%</span>
+                        <!-- Slide 3 -->
+                        <article class="coverflow-card" data-index="2">
+                            <div class="card-split">
+                                <div class="card-left">
+                                    <span class="card-eyebrow">HEALTHCARE & WELLNESS GRID</span>
+                                    <h3 class="card-heading">AROGYA RAKSHA</h3>
+                                    <p class="card-text">A comprehensive digital health management portal aimed at enhancing accessibility to medical guidance, health tracking, and digital healthcare resources across underserved communities.</p>
+                                    <div class="card-pills">
+                                        <span class="pill pill-red">HEALTHCARE</span>
+                                        <span class="pill pill-red">SERVICES</span>
+                                        <span class="pill">REACT.JS</span>
+                                        <span class="pill">APIS</span>
+                                    </div>
+                                    <a class="card-link" href="https://arogyaraksha-one.vercel.app" target="_blank" rel="noopener noreferrer">
+                                        Launch Site
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                                    </a>
+                                </div>
+                                <div class="card-right">
+                                    <div class="preview-frame">
+                                        <span class="live-pill">LIVE</span>
+                                        <img src="/project_arogya.png" alt="ArogyaRaksha" class="preview-img" />
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                        <div class="card-footer">
-                            <ul>
-                                <li>
-                                    <img src="/project_contributors.png" alt="Sample Contributors preview" />
-                                </li>
-                                <li>
-                                    <a href="http://samplecontributors.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-add" aria-label="Open Sample Contributors">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 0 1 .75.75v6.75h6.75a.75.75 0 0 1 0 1.5h-6.75v6.75a.75.75 0 0 1-1.5 0v-6.75H4.5a.75.75 0 0 1 0-1.5h6.75V4.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
-                                        </svg>
-                                    </a>
-                                </li>
-                            </ul>
-                            <a href="http://samplecontributors.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-countdown">Live Site</a>
-                        </div>
-                    </article>
+                        </article>
 
-                    <!-- Project 5: Denami Platform -->
-                    <article class="course-card blue" data-reveal-item>
-                        <div class="card-header">
-                            <div class="date">Tailwind &bull; Design System</div>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="card-icon" aria-hidden="true">
-                                <path fill-rule="evenodd" d="M10.5 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" clip-rule="evenodd" />
-                            </svg>
-                        </div>
-                        <div class="card-body">
-                            <h3>Denami Platform</h3>
-                            <p>Next-generation web showcase with fluid UI interactions &amp; high performance.</p>
-                            <div class="progress">
-                                <span>Completion</span>
-                                <div class="progress-bar" style="--progress: 100%;"></div>
-                                <span>100%</span>
+                        <!-- Slide 4 -->
+                        <article class="coverflow-card" data-index="3">
+                            <div class="card-split">
+                                <div class="card-left">
+                                    <span class="card-eyebrow">OPEN SOURCE DEVELOPER HUB</span>
+                                    <h3 class="card-heading">SAMPLE CONTRIBUTORS</h3>
+                                    <p class="card-text">A contributor management and collaboration engine engineered to track community participation, gamify open source projects, and streamline team workflows.</p>
+                                    <div class="card-pills">
+                                        <span class="pill pill-red">OPEN SOURCE</span>
+                                        <span class="pill pill-red">COMMUNITY</span>
+                                        <span class="pill">NEXT.JS</span>
+                                        <span class="pill">VERCEL</span>
+                                    </div>
+                                    <a class="card-link" href="http://samplecontributors.vercel.app/" target="_blank" rel="noopener noreferrer">
+                                        Launch Site
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                                    </a>
+                                </div>
+                                <div class="card-right">
+                                    <div class="preview-frame">
+                                        <span class="live-pill">LIVE</span>
+                                        <img src="/project_contributors.png" alt="Sample Contributors" class="preview-img" />
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                        <div class="card-footer">
-                            <ul>
-                                <li>
-                                    <img src="/project_denami.png" alt="Denami Platform preview" />
-                                </li>
-                                <li>
-                                    <a href="https://denami.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-add" aria-label="Open Denami Platform">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 0 1 .75.75v6.75h6.75a.75.75 0 0 1 0 1.5h-6.75v6.75a.75.75 0 0 1-1.5 0v-6.75H4.5a.75.75 0 0 1 0-1.5h6.75V4.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
-                                        </svg>
-                                    </a>
-                                </li>
-                            </ul>
-                            <a href="https://denami.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-countdown">Live Site</a>
-                        </div>
-                    </article>
+                        </article>
 
-                    <!-- Project 6: AnswerHub -->
-                    <article class="course-card green" data-reveal-item>
-                        <div class="card-header">
-                            <div class="date">React.js &bull; Next.js</div>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="card-icon" aria-hidden="true">
-                                <path fill-rule="evenodd" d="M10.5 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm0 6a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" clip-rule="evenodd" />
-                            </svg>
-                        </div>
-                        <div class="card-body">
-                            <h3>AnswerHub</h3>
-                            <p>Community-driven Q&amp;A portal for technical knowledge sharing &amp; discussions.</p>
-                            <div class="progress">
-                                <span>Completion</span>
-                                <div class="progress-bar" style="--progress: 100%;"></div>
-                                <span>100%</span>
+                        <!-- Slide 5 -->
+                        <article class="coverflow-card" data-index="4">
+                            <div class="card-split">
+                                <div class="card-left">
+                                    <span class="card-eyebrow">MODERN PRODUCT SHOWCASE</span>
+                                    <h3 class="card-heading">DENAMI PLATFORM</h3>
+                                    <p class="card-text">Next-generation digital experience application focusing on fluid UI interactions, responsive web engineering, high performance, and visual elegance.</p>
+                                    <div class="card-pills">
+                                        <span class="pill pill-red">WEB APP</span>
+                                        <span class="pill pill-red">DESIGN SYSTEM</span>
+                                        <span class="pill">TAILWIND</span>
+                                        <span class="pill">VERCEL</span>
+                                    </div>
+                                    <a class="card-link" href="https://denami.vercel.app/" target="_blank" rel="noopener noreferrer">
+                                        Launch Site
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                                    </a>
+                                </div>
+                                <div class="card-right">
+                                    <div class="preview-frame">
+                                        <span class="live-pill">LIVE</span>
+                                        <img src="/project_denami.png" alt="Denami" class="preview-img" />
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                        <div class="card-footer">
-                            <ul>
-                                <li>
-                                    <img src="/project_answerhub.png" alt="AnswerHub preview" />
-                                </li>
-                                <li>
-                                    <a href="https://answerhub-zeta.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-add" aria-label="Open AnswerHub">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 0 1 .75.75v6.75h6.75a.75.75 0 0 1 0 1.5h-6.75v6.75a.75.75 0 0 1-1.5 0v-6.75H4.5a.75.75 0 0 1 0-1.5h6.75V4.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
-                                        </svg>
-                                    </a>
-                                </li>
-                            </ul>
-                            <a href="https://answerhub-zeta.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-countdown">Live Site</a>
-                        </div>
-                    </article>
+                        </article>
 
+                        <!-- Slide 6 -->
+                        <article class="coverflow-card" data-index="5">
+                            <div class="card-split">
+                                <div class="card-left">
+                                    <span class="card-eyebrow">COMMUNITY DISCUSSION ENGINE</span>
+                                    <h3 class="card-heading">ANSWERHUB</h3>
+                                    <p class="card-text">A community-driven Q&A portal built for technical knowledge sharing, collaborative troubleshooting, and interactive discussions across student groups.</p>
+                                    <div class="card-pills">
+                                        <span class="pill pill-red">COMMUNITY</span>
+                                        <span class="pill pill-red">Q&amp;A</span>
+                                        <span class="pill">REACT.JS</span>
+                                        <span class="pill">NEXT.JS</span>
+                                    </div>
+                                    <a class="card-link" href="https://answerhub-zeta.vercel.app" target="_blank" rel="noopener noreferrer">
+                                        Launch Site
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                                    </a>
+                                </div>
+                                <div class="card-right">
+                                    <div class="preview-frame">
+                                        <span class="live-pill">LIVE</span>
+                                        <img src="/project_answerhub.png" alt="AnswerHub" class="preview-img" />
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div><!-- /coverflow-track -->
+
+                    <!-- Coverflow Indicators -->
+                    <div class="coverflow-dots" id="coverflow-dots"></div>
                 </div>
             </section>
 
