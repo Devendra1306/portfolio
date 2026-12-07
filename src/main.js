@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from '@studio-freight/lenis';
-import LockerScene from './components/LockerScene';
+import SpiralIntro from './components/SpiralIntro';
 import SolarSystem from './components/SolarSystem';
 import GlobeScene from './components/GlobeScene';
 import { getStarTexture } from './utils/StarTexture';
@@ -92,7 +92,7 @@ class App {
         this.createStars();
 
         // Initialize Scenes
-        this.lockerScene = new LockerScene(this.scene, this.camera, this.renderer);
+        this.lockerScene = new SpiralIntro(this.scene, this.camera, this.renderer);
 
         // Initialize SolarSystem (Hidden initially)
         this.solarSystem = new SolarSystem(this.scene, this.camera);
