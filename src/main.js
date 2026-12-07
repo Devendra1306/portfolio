@@ -88,6 +88,13 @@ class App {
 
         this.clock = new THREE.Clock();
 
+        // Scene Lighting
+        this.ambientLight = new THREE.AmbientLight(0xffffff, 0.25);
+        this.scene.add(this.ambientLight);
+        this.pointLight = new THREE.PointLight(0xffffff, 1, 0, 0);
+        this.pointLight.position.set(5, 5, 5);
+        this.scene.add(this.pointLight);
+
         // GLOBAL STARS (Always Visible)
         this.createStars();
 
